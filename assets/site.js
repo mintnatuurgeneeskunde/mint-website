@@ -77,6 +77,7 @@
           if (res.ok) {
             if (message) showMessage(message, 'Bedankt, je bericht is verstuurd! Ik reageer zo snel mogelijk.', true);
             form.reset();
+            if (typeof gtag === 'function') gtag('event', 'contact_formulier_voltooid');
           } else {
             if (message) showMessage(message, 'Er ging iets mis, probeer het later opnieuw.', false);
           }
@@ -109,6 +110,7 @@
         })
           .then(function (res) {
             if (res.ok) {
+              if (typeof gtag === 'function') gtag('event', form.dataset.gaEvent || 'formulier_voltooid');
               window.location.href = form.dataset.redirect;
             } else {
               if (message) showMessage(message, 'Er ging iets mis, probeer het later opnieuw of mail naar thirza@mint-natuurgeneeskunde.nl.', false);

@@ -122,6 +122,21 @@
 /recept-zelf-fire-cider-maken-video/diensten  /diensten   301
 /cart/diensten           /diensten   301
 
+# Oude WordPress datumarchieven, auteurspagina, portfolio en account-URL's (gevonden via GA4, 2026-12-10)
+/2015/*                /blog   301
+/2016/*                /blog   301
+/2017/*                /blog   301
+/2018/*                /blog   301
+/2019/*                /blog   301
+/2020/*                /blog   301
+/2021/*                /blog   301
+/author/*              /blog   301
+/portfolio/*           /blog   301
+/portfolio_cat/*       /blog   301
+/my-account            /       301
+/my-account/*          /       301
+/elements/*            /veelgestelde-vragen   301
+
 # Oude webshop (WooCommerce, vóór migratie naar MijnDiaz) -> nieuwe externe webshop
 /shop/     https://mintnatuurgeneeskunde.clientomgeving.nl/winkel   301
 /shop      https://mintnatuurgeneeskunde.clientomgeving.nl/winkel   301
