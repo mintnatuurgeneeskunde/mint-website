@@ -51,12 +51,6 @@
 /spoed/                /veelgestelde-vragen  301
 /spoed                 /veelgestelde-vragen  301
 
-# Oude WordPress-URL's die nog geïndexeerd staan in Google Search Console (gevonden 2026-11-04)
-# Wildcards zodat ook nog niet ontdekte oude tag/category/media-URL's worden opgevangen
-/tag/*                 /blog   301
-/category/*            /blog   301
-/wp-content/uploads/*   /blog   301
-
 # Oude platte WordPress-blogpost-URL's (zonder /blog/ prefix) die nog verkeer krijgen (gevonden via GA4, 2026-11-17)
 /natuurlijke-oplossingen-bij-lichen-sclerosus/   /blog/lichen-sclerosus   301
 /natuurlijke-oplossingen-bij-lichen-sclerosus    /blog/lichen-sclerosus   301
@@ -123,27 +117,13 @@
 /cart/diensten           /diensten   301
 
 # Oude WordPress datumarchieven, auteurspagina, portfolio en account-URL's (gevonden via GA4, 2026-12-10)
-/2015/*                /blog   301
-/2016/*                /blog   301
-/2017/*                /blog   301
-/2018/*                /blog   301
-/2019/*                /blog   301
-/2020/*                /blog   301
-/2021/*                /blog   301
-/author/*              /blog   301
-/portfolio/*           /blog   301
-/portfolio_cat/*       /blog   301
 /my-account            /       301
-/my-account/*          /       301
-/elements/*            /veelgestelde-vragen   301
 
 # Oude webshop (WooCommerce, vóór migratie naar MijnDiaz) -> nieuwe externe webshop
 /shop/     https://mintnatuurgeneeskunde.clientomgeving.nl/winkel   301
 /shop      https://mintnatuurgeneeskunde.clientomgeving.nl/winkel   301
 /cart/     https://mintnatuurgeneeskunde.clientomgeving.nl/winkel   301
 /store     https://mintnatuurgeneeskunde.clientomgeving.nl/winkel   301
-/product/*            https://mintnatuurgeneeskunde.clientomgeving.nl/winkel   301
-/product-category/*   https://mintnatuurgeneeskunde.clientomgeving.nl/winkel   301
 
 # Elke huidige blogpost-slug zonder /blog/ prefix -> /blog/<slug> (gevonden via natuurmama.nl fire-cider-keten, 2026-12-10)
 # natuurmama.nl redirect zelf al naar de huidige slugnaam, maar zonder /blog/ ervoor -> 404 op mint-natuurgeneeskunde.nl
@@ -151,8 +131,6 @@
 /aarden-blote-voeten-in-het-gras    /blog/aarden-blote-voeten-in-het-gras   301
 /alles-over-copaiba-etherische-olie-6-toepassingen/   /blog/alles-over-copaiba-etherische-olie-6-toepassingen   301
 /alles-over-copaiba-etherische-olie-6-toepassingen    /blog/alles-over-copaiba-etherische-olie-6-toepassingen   301
-/aromatherapie-in-de-kraamweek-ik-geef-je-tal-van-tips-tricks/   /blog/aromatherapie-in-de-kraamweek-ik-geef-je-tal-van-tips-tricks   301
-/aromatherapie-in-de-kraamweek-ik-geef-je-tal-van-tips-tricks    /blog/aromatherapie-in-de-kraamweek-ik-geef-je-tal-van-tips-tricks   301
 /bewust-omgaan-met-etherische-olie/   /blog/bewust-omgaan-met-etherische-olie   301
 /bewust-omgaan-met-etherische-olie    /blog/bewust-omgaan-met-etherische-olie   301
 /buikpijn-kinderen-aromatherapie/   /blog/buikpijn-kinderen-aromatherapie   301
@@ -203,7 +181,6 @@
 /gezond-doen-vs-gezond-zijn    /blog/gezond-doen-vs-gezond-zijn   301
 /gietijzeren-pannen-inbranden-en-onderhouden-zo-doe-je-dat/   /blog/gietijzeren-pannen-inbranden-en-onderhouden-zo-doe-je-dat   301
 /gietijzeren-pannen-inbranden-en-onderhouden-zo-doe-je-dat    /blog/gietijzeren-pannen-inbranden-en-onderhouden-zo-doe-je-dat   301
-/groeipijn-bij-kinderen-verzachten-op-een-natuurlijke-manier/   /blog/groeipijn-bij-kinderen-verzachten-op-een-natuurlijke-manier   301
 /groeipijn-bij-kinderen-verzachten-op-een-natuurlijke-manier    /blog/groeipijn-bij-kinderen-verzachten-op-een-natuurlijke-manier   301
 /histamine-intolerantie/   /blog/histamine-intolerantie   301
 /histamine-intolerantie    /blog/histamine-intolerantie   301
@@ -215,7 +192,6 @@
 /hoe-vind-je-betrouwbare-informatie-over-etherische-olie-met-deze-tips-kom-je-een-heel-eind    /blog/hoe-vind-je-betrouwbare-informatie-over-etherische-olie-met-deze-tips-kom-je-een-heel-eind   301
 /hoofdluis-bestrijden-etherische-olie/   /blog/hoofdluis-bestrijden-etherische-olie   301
 /hoofdluis-bestrijden-etherische-olie    /blog/hoofdluis-bestrijden-etherische-olie   301
-/hoofdpijn-en-migraine-verlichten-met-etherische-olie-tips-recept/   /blog/hoofdpijn-en-migraine-verlichten-met-etherische-olie-tips-recept   301
 /hoofdpijn-en-migraine-verlichten-met-etherische-olie-tips-recept    /blog/hoofdpijn-en-migraine-verlichten-met-etherische-olie-tips-recept   301
 /hoogsensitiviteit-aromatherapie/   /blog/hoogsensitiviteit-aromatherapie   301
 /hoogsensitiviteit-aromatherapie    /blog/hoogsensitiviteit-aromatherapie   301
@@ -225,7 +201,6 @@
 /is-etherische-olie-een-natuurproduct-of-toch-niet    /blog/is-etherische-olie-een-natuurproduct-of-toch-niet   301
 /is-etherische-olie-gevaarlijk/   /blog/is-etherische-olie-gevaarlijk   301
 /is-etherische-olie-gevaarlijk    /blog/is-etherische-olie-gevaarlijk   301
-/je-tandenborstel-reinigen-met-baking-soda-zo-doe-je-dat/   /blog/je-tandenborstel-reinigen-met-baking-soda-zo-doe-je-dat   301
 /je-tandenborstel-reinigen-met-baking-soda-zo-doe-je-dat    /blog/je-tandenborstel-reinigen-met-baking-soda-zo-doe-je-dat   301
 /jeuk-natuurlijke-tips/   /blog/jeuk-natuurlijke-tips   301
 /jeuk-natuurlijke-tips    /blog/jeuk-natuurlijke-tips   301
@@ -239,11 +214,9 @@
 /maak-een-ontspannend-kompres-voor-kinderen    /blog/maak-een-ontspannend-kompres-voor-kinderen   301
 /menstruatiepijn-pms-aromatherapie/   /blog/menstruatiepijn-pms-aromatherapie   301
 /menstruatiepijn-pms-aromatherapie    /blog/menstruatiepijn-pms-aromatherapie   301
-/menstruatieproducten-en-vaginale-gezondheid-dit-moet-je-weten/   /blog/menstruatieproducten-en-vaginale-gezondheid-dit-moet-je-weten   301
 /menstruatieproducten-en-vaginale-gezondheid-dit-moet-je-weten    /blog/menstruatieproducten-en-vaginale-gezondheid-dit-moet-je-weten   301
 /met-deze-tips-ga-je-duurzaam-om-met-natuurlijke-producten/   /blog/met-deze-tips-ga-je-duurzaam-om-met-natuurlijke-producten   301
 /met-deze-tips-ga-je-duurzaam-om-met-natuurlijke-producten    /blog/met-deze-tips-ga-je-duurzaam-om-met-natuurlijke-producten   301
-/misselijkheid-verlichten-met-aromatherapie-7-etherische-olien-recept/   /blog/misselijkheid-verlichten-met-aromatherapie-7-etherische-olien-recept   301
 /misselijkheid-verlichten-met-aromatherapie-7-etherische-olien-recept    /blog/misselijkheid-verlichten-met-aromatherapie-7-etherische-olien-recept   301
 /nachtmerries-en-nare-dromen-aromatherapie-kan-je-kind-helpen-om-fijn-te-slapen/   /blog/nachtmerries-en-nare-dromen-aromatherapie-kan-je-kind-helpen-om-fijn-te-slapen   301
 /nachtmerries-en-nare-dromen-aromatherapie-kan-je-kind-helpen-om-fijn-te-slapen    /blog/nachtmerries-en-nare-dromen-aromatherapie-kan-je-kind-helpen-om-fijn-te-slapen   301
@@ -259,7 +232,6 @@
 /oestrogeendominantie    /blog/oestrogeendominantie   301
 /oilpulling-een-makkelijke-routine-voor-betere-mondgezondheid/   /blog/oilpulling-een-makkelijke-routine-voor-betere-mondgezondheid   301
 /oilpulling-een-makkelijke-routine-voor-betere-mondgezondheid    /blog/oilpulling-een-makkelijke-routine-voor-betere-mondgezondheid   301
-/ondersteun-je-lever-met-een-leverpakking-nog-meer-tips-te-ontgiften/   /blog/ondersteun-je-lever-met-een-leverpakking-nog-meer-tips-te-ontgiften   301
 /ondersteun-je-lever-met-een-leverpakking-nog-meer-tips-te-ontgiften    /blog/ondersteun-je-lever-met-een-leverpakking-nog-meer-tips-te-ontgiften   301
 /ontdek-de-etherische-olie-van-geranium-10-toepassingen/   /blog/ontdek-de-etherische-olie-van-geranium-10-toepassingen   301
 /ontdek-de-etherische-olie-van-geranium-10-toepassingen    /blog/ontdek-de-etherische-olie-van-geranium-10-toepassingen   301
@@ -269,7 +241,6 @@
 /ontdek-de-etherische-olie-van-mandarijn-met-10-toepassingen    /blog/ontdek-de-etherische-olie-van-mandarijn-met-10-toepassingen   301
 /opname-etherische-olie-lichaam/   /blog/opname-etherische-olie-lichaam   301
 /opname-etherische-olie-lichaam    /blog/opname-etherische-olie-lichaam   301
-/overmatig-zweten/   /blog/overmatig-zweten   301
 /overmatig-zweten    /blog/overmatig-zweten   301
 /parasieten-in-je-darmen/   /blog/parasieten-in-je-darmen   301
 /parasieten-in-je-darmen    /blog/parasieten-in-je-darmen   301
@@ -279,13 +250,11 @@
 /recept-chocoladekoekjes-met-melkkefir    /blog/recept-chocoladekoekjes-met-melkkefir   301
 /recept-gezichtsmasker-tegen-puistjes-en-acne/   /blog/recept-gezichtsmasker-tegen-puistjes-en-acne   301
 /recept-gezichtsmasker-tegen-puistjes-en-acne    /blog/recept-gezichtsmasker-tegen-puistjes-en-acne   301
-/recept-ontspannend-badzout-met-etherische-olie/   /blog/recept-ontspannend-badzout-met-etherische-olie   301
 /recept-ontspannend-badzout-met-etherische-olie    /blog/recept-ontspannend-badzout-met-etherische-olie   301
 /recept-wc-poetspoeder-low-budget-en-duurzaam-je-toilet-schoonmaken/   /blog/recept-wc-poetspoeder-low-budget-en-duurzaam-je-toilet-schoonmaken   301
 /recept-wc-poetspoeder-low-budget-en-duurzaam-je-toilet-schoonmaken    /blog/recept-wc-poetspoeder-low-budget-en-duurzaam-je-toilet-schoonmaken   301
 /scrubzout-etherische-olie/   /blog/scrubzout-etherische-olie   301
 /scrubzout-etherische-olie    /blog/scrubzout-etherische-olie   301
-/sheabutter-een-natuurlijke-bescherming-voor-je-huid-en-lippen-in-de-winter/   /blog/sheabutter-een-natuurlijke-bescherming-voor-je-huid-en-lippen-in-de-winter   301
 /sheabutter-een-natuurlijke-bescherming-voor-je-huid-en-lippen-in-de-winter    /blog/sheabutter-een-natuurlijke-bescherming-voor-je-huid-en-lippen-in-de-winter   301
 /vaginale-schimmelinfectie/   /blog/vaginale-schimmelinfectie   301
 /vaginale-schimmelinfectie    /blog/vaginale-schimmelinfectie   301
@@ -311,9 +280,27 @@
 /wintertenen    /blog/wintertenen   301
 /zalf-tegen-schimmelnagels/   /blog/zalf-tegen-schimmelnagels   301
 /zalf-tegen-schimmelnagels    /blog/zalf-tegen-schimmelnagels   301
-/zelf-natuurlijke-lippenbalsem-maken-recept/   /blog/zelf-natuurlijke-lippenbalsem-maken-recept   301
 /zelf-natuurlijke-lippenbalsem-maken-recept    /blog/zelf-natuurlijke-lippenbalsem-maken-recept   301
 /zo-ga-je-om-met-een-griepvirus/   /blog/zo-ga-je-om-met-een-griepvirus   301
 /zo-ga-je-om-met-een-griepvirus    /blog/zo-ga-je-om-met-een-griepvirus   301
 /zo-maak-je-eenvoudig-antigriephoning-voor-extra-weerstand/   /blog/zo-maak-je-eenvoudig-antigriephoning-voor-extra-weerstand   301
 /zo-maak-je-eenvoudig-antigriephoning-voor-extra-weerstand    /blog/zo-maak-je-eenvoudig-antigriephoning-voor-extra-weerstand   301
+
+# Wildcard-redirects (deze moeten na alle statische regels staan: Cloudflare Pages telt elke regel ná de eerste wildcard mee in het 100-dynamic-redirects budget, ook statische regels -- 2026-12-10)
+/tag/*                 /blog   301
+/category/*            /blog   301
+/wp-content/uploads/*   /blog   301
+/2015/*                /blog   301
+/2016/*                /blog   301
+/2017/*                /blog   301
+/2018/*                /blog   301
+/2019/*                /blog   301
+/2020/*                /blog   301
+/2021/*                /blog   301
+/author/*              /blog   301
+/portfolio/*           /blog   301
+/portfolio_cat/*       /blog   301
+/my-account/*          /       301
+/elements/*            /veelgestelde-vragen   301
+/product/*            https://mintnatuurgeneeskunde.clientomgeving.nl/winkel   301
+/product-category/*   https://mintnatuurgeneeskunde.clientomgeving.nl/winkel   301
