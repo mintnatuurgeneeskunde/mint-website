@@ -290,6 +290,7 @@
 /tag/*                 /blog   301
 /category/*            /blog   301
 /wp-content/uploads/*   /blog   301
+/wp-json/*              /       301
 /2015/*                /blog   301
 /2016/*                /blog   301
 /2017/*                /blog   301
